@@ -1269,8 +1269,8 @@ The software author is not affiliated with, endorsed by, or responsible for thes
     if (zoneLabelMode !== 'iana') zoneLabelMode = 'geo';
     let hourFormat   = store.get('masterclock-hourformat', '24');
     let pulseEnabled = store.get('masterclock-pulse', 'true') !== 'false';
-    let model        = store.get('masterclock-model', 'room-control');
-    let theme        = store.get('masterclock-theme', 'classic');
+    let model        = let model = 'classic';
+    let theme        = let theme = 'cyan';
     let worldZones   = loadWorldZones();
 
     if (!MODELS.includes(model)) model = 'room-control';
